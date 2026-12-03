@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WorldLore AI — Short-Form Documentary Studio</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --card: #131b33;
+      --text: #eef2ff;
+      --muted: #a5b4fc;
+      --accent: #38bdf8;
+      --border: rgba(148, 163, 184, 0.22);
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 48px auto;
+      padding: 0 24px 64px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-top: 24px;
+    }
+    h1, h2 { margin-top: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { display: flex; gap: 18px; margin-top: 12px; font-size: 0.95rem; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Official Application Homepage</span>
+    <h1 style="margin-top: 12px;">WorldLore AI</h1>
+    <p>
+      <strong>WorldLore AI</strong> is a creator-operated vertical documentary production and scheduling
+      application running locally on macOS. It researches primary and corroborated sources, verifies
+      licensing and technical quality gates, and schedules 60-second educational and documentary Shorts
+      for the official WorldLore AI channels.
+    </p>
+    <nav class="nav" aria-label="Legal and channel links">
+      <a href="https://www.youtube.com/channel/UCoOv96u_qUeOnNzOtyo3itA" rel="noopener">Official YouTube Channel (@worldloreai)</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+
+    <section class="card">
+      <h2>What WorldLore AI Does</h2>
+      <ul>
+        <li>Produces fact-checked 9:16 vertical short documentaries across science, technology, sports, entertainment, and global culture using public-domain, Creative Commons, and original procedural visuals.</li>
+        <li>Enforces automated technical quality control and mandatory human visual approval before any episode is scheduled.</li>
+        <li>Uses the official YouTube Data API v3 solely to upload approved video files, attach thumbnails, and verify upload status on the creator's own authorized YouTube channel.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact &amp; Data Transparency</h2>
+      <p>
+        WorldLore AI is operated as a private creator studio and does not offer public third-party user
+        accounts, paid subscriptions, or advertising trackers. For questions regarding channel content or
+        OAuth data handling, contact <a href="mailto:sayasfoo07@gmail.com">sayasfoo07@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
